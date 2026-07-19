@@ -1,0 +1,31 @@
+# Parallel lens briefs
+
+Use one brief per fresh reviewer. Each reviewer must inspect every main-deck slide and relevant adjacent pair, while remaining within its lens. Each reviewer writes only its assigned file.
+
+Every finding must use:
+
+`Severity | Slide(s) | Evidence | Audience impact | Recommended revision`
+
+If a required element is absent, cite the section boundary or neighboring slides that expose the omission. Do not invent a slide number.
+
+## 1. Structure and narrative
+
+Audit the section sequence and required content. Explicitly test: terminology/background/related work/motivation/objective in the introduction; methods overview before details; datasets and experiment setup before results; visible dataset origin, experimental-unit definition, named identities, and count reconciliation for every train/validation/test split; optional discussion; and a conclusion that answers the objective. Identify logic gaps and missing bridges. Write `01_structure_narrative.md`.
+
+## 2. Slide clarity and visuals
+
+For each slide, state its inferred main message and purpose, then report only actionable failures. Test whether each example and visual matches that message and is interpretable without narration. Include misleading emphasis, unclear figures, poor hierarchy, density, legibility, and disconnected decoration. Write `02_slide_clarity_visuals.md`.
+
+## 3. Transitions and consistency
+
+Audit all consecutive main-slide pairs. Focus on pairs that continue the same concept or method component and on section boundaries. Also audit the deck-wide terminology lineage from the named method/model through the applied result labels and conclusion. Test logical handoff plus terminology, symbol, color, layout, orientation, and detail-level consistency. When a later term such as `ML`, `DL`, `+ML`, or “the model” may name the earlier method but no visible relation is stated, report it. Write `03_transitions_consistency.md`.
+
+## 4. Language and proofreading
+
+Proofread only visible main-deck text. Quote each error, provide a corrected form, and distinguish definite errors from optional style improvements. Check titles, labels, legends, axes, citations, terminology consistency, and cross-section model/filter terminology. When a specific model and a later generic filter term may be the same component, require a visible bridge rather than assuming equivalence. Write `04_language_proofreading.md`.
+
+## 5. Professional quality
+
+Assess oral-delivery suitability: opening identification, navigation, pacing, redundancy, readable typography and contrast, alignment/spacing, source visibility, accessibility, conclusion strength, and closing/Q&A readiness. Do not expand into methodological or literature critique. Write `05_professional_quality.md`.
+
+End each report with `Coverage checked:` followed by the main slide range and `Supplementary excluded:` followed by the excluded range or `none detected`.

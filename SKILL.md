@@ -1,0 +1,67 @@
+---
+name: review-defense-deck
+description: Use when asked to critique, audit, proofread, or assess the presentation quality, structure, narrative flow, slide-to-slide logic, visuals, examples, consistency, readability, or language of a thesis or dissertation oral-defense deck in PPTX or PDF form.
+---
+
+# Review an Oral-Defense Deck
+
+Produce an evidence-backed review of the main presentation. Treat rendered slides as the source of truth for what the audience sees. Do not review supplementary or backup slides. Deliver the master review in English and Traditional Chinese.
+
+## Required supporting skills
+
+- For PPTX input, **REQUIRED SUB-SKILL:** use `pptx` to extract and render the deck.
+- For PDF input, **REQUIRED SUB-SKILL:** use `pdf` to extract and render the deck.
+
+## 1. Prepare one shared evidence set
+
+Create `review_outputs/<deck-stem>/` beside the input deck. If that directory already exists, create `review_outputs/<deck-stem>-<input-extension>/`; never overwrite or reuse another run. Render every slide to a numbered source image and extract its visible text. Never infer visual quality from extracted text alone.
+
+Read the complete rendered deck once and write `00_deck_map.md` with one row per slide:
+
+`slide | title | inferred section | purpose/main message | main/supplementary`
+
+Identify the first explicit supplementary boundary (`Supplementary`, `Appendix`, `Backup`, `Additional material`, or an equivalent divider). Exclude that divider and all following slides from every review finding. If no divider exists, treat slides through the main conclusion or acknowledgments as main; record any boundary uncertainty in the deck map.
+
+Map the main deck into Introduction, Methods, Results, optional Discussion, Conclusion, and closing slides. Read [references/review-rubric.md](references/review-rubric.md) before mapping.
+
+Before dispatch, append two visible-evidence ledgers to `00_deck_map.md`:
+
+- **Terminology lineage:** each model, method, classifier, filter, acronym, and shorthand used from Methods through Conclusion; record first slide, later labels, and whether their relationship is explicitly stated. Treat hierarchical terms such as CNN and ML as unlinked until the deck makes their relationship visible.
+- **Dataset traceability:** each stated train/validation/test count, the named cohort, sample, cell-line, or dataset identities, visible origin/source, definition of one dataset or experimental unit, and whether the stated count reconciles with the named identities and split.
+
+After fixing the boundary, create `main_slides/` containing only the main-deck images and `main_text.txt` containing only main-deck visible text. These are the review evidence set. Keep full-deck renders and text private to the coordinator.
+
+## 2. Dispatch five independent reviews in parallel
+
+Read [references/lens-briefs.md](references/lens-briefs.md), then spawn all five reviewers before waiting for any result. Do not split the deck into slide ranges: every reviewer needs the whole main deck to judge continuity. Give each reviewer only:
+
+- the deck name and input format, but not the source-deck path;
+- `00_deck_map.md`;
+- `main_slides/` and `main_text.txt` only;
+- the rubric and output-contract paths;
+- its assigned lens and output filename.
+
+Assign exclusive ownership of these files:
+
+1. `01_structure_narrative.md`
+2. `02_slide_clarity_visuals.md`
+3. `03_transitions_consistency.md`
+4. `04_language_proofreading.md`
+5. `05_professional_quality.md`
+
+Require exact slide numbers and visible evidence. Reviewers must not inspect supplementary slides, perform web research, audit scientific validity, edit the deck, or read another reviewer's file. Dataset traceability is in scope only as a visible experimental-setting requirement; do not infer, verify, or challenge the scientific validity of an unstated source.
+
+After dispatch, append a `Parallel review manifest` to `00_deck_map.md` listing the five distinct agent/task identifiers, lens, owned output, and status. Record that all five were dispatched before waiting for completion. This manifest is required run evidence, not a substitute for checking the five reports.
+
+## 3. Synthesize and verify
+
+After all five files exist, read them and the source slides yourself. Write `06_MASTER_review.md` and its complete Traditional-Chinese counterpart `07_MASTER_review_zh-TW.md` using [references/output-contract.md](references/output-contract.md). Translate the verified English master report; preserve its slide numbers, severity, finding IDs, evidence, and recommendations. Do not introduce new findings in only one language.
+
+- Verify every cited slide and quoted wording against the rendered slide or extracted text.
+- Merge duplicates while preserving the clearest evidence and recommendation.
+- Reconcile disagreements explicitly; do not decide by vote.
+- Keep presentation contradictions in scope when a visible number, label, example, or figure conflicts with the stated message.
+- Keep deeper claims about methodology, novelty, statistics, or literature out of scope unless the user separately requests a scientific audit.
+- Confirm that no finding cites the supplementary divider or any later slide.
+
+Finish only when all eight Markdown artifacts exist and both master reports contain the supplementary boundary, prioritized fixes, slide-level findings, transition findings, proofreading corrections, and the readiness checklist.

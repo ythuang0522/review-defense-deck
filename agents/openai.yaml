@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review Defense Deck"
+  short_description: "Audit oral-defense slide decks for presentation quality"
+  default_prompt: "Use $review-defense-deck to review this thesis-defense deck and produce the full bilingual review pack."

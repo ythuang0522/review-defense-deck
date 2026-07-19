@@ -1,0 +1,35 @@
+# Review-pack output contract
+
+All reports are Markdown. Use exact slide numbers. Keep recommendations concrete enough that the presenter can revise the deck without guessing. `00_deck_map.md` must include the slide map, boundary decision, terminology-lineage ledger, dataset-traceability ledger, and five-entry Parallel review manifest required by `SKILL.md`.
+
+## Lens reports
+
+Begin with the lens name, main-slide range, and supplementary boundary. Group findings by severity, then use this table:
+
+| Severity | Slide(s) | Evidence | Audience impact | Recommended revision |
+|---|---:|---|---|---|
+
+End with the required coverage lines from `lens-briefs.md`. A lens may report “No finding” only after checking its full assigned scope.
+
+`02_slide_clarity_visuals.md` must begin its findings with a complete table containing exactly one row for every main slide:
+
+`Slide | Inferred main message | Inferred purpose`
+
+This inventory is required even when a slide has no actionable finding.
+
+## Master reports
+
+Write the English master report as `06_MASTER_review.md` in this order:
+
+1. **Executive verdict** — readiness in 3–5 sentences, grounded in the most consequential presentation issues.
+2. **Deck boundaries** — main range, supplementary range, inferred section ranges, and any boundary uncertainty.
+3. **Must-fix before defense** — a deduplicated, ordered list of Critical and Major changes.
+4. **Structural coverage** — a table for introduction terminology/background/related work/motivation/objective, methods overview/details, method-to-result nomenclature, dataset provenance/count reconciliation, results setup/findings, optional discussion, conclusion, and closing; mark each `Present`, `Weak`, `Missing`, `Misordered`, or `Not applicable` with slide evidence. Use `Not applicable` when optional Discussion is absent.
+5. **Slide-by-slide findings** — one row per affected main slide using the common finding fields.
+6. **Transition findings** — affected consecutive pairs and any deck-wide method-to-results terminology lineage gap, with the broken handoff or inconsistency and the proposed bridge.
+7. **Proofreading corrections** — `Slide | Original | Correction | Reason`.
+8. **Professional-readiness checklist** — `Ready`, `Needs revision`, or `Not applicable` for narrative, objectives, methods overview, method/filter nomenclature, dataset traceability, results setup, visual clarity, continuity, language, readability/accessibility, conclusion, and closing slide.
+
+Do not repeat the same issue in multiple sections; cross-reference its canonical entry. Do not include findings from the supplementary divider or later slides. Do not assign an overall numerical score.
+
+Write `07_MASTER_review_zh-TW.md` as a complete Traditional-Chinese counterpart to `06_MASTER_review.md`. It must retain the same eight sections, finding IDs, slide references, severity, evidence, and recommendations. Translate quoted source-slide text only when a translation is helpful; retain the original wording alongside it when the correction depends on the exact English text. Do not add, remove, or re-prioritize findings in one language only.

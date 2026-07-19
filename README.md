@@ -1,0 +1,22 @@
+# review-defense-deck
+
+A Codex skill for evidence-backed review of thesis and dissertation oral-defense decks in PDF or PowerPoint format.
+
+The skill renders and maps the main deck, excludes supplementary material, performs five independent presentation-focused reviews, and produces English plus Traditional-Chinese master reports. It covers narrative flow, visual clarity, transitions, language, professional readiness, method-to-result terminology lineage, and visible dataset traceability.
+
+## Install
+
+Copy or clone this repository into a Codex skill location, for example:
+
+```bash
+cp -R review-defense-deck /path/to/skills/review-defense-deck
+```
+
+Then ask Codex to use `review-defense-deck` with a thesis-defense PDF or PPTX file.
+
+## Contents
+
+- `SKILL.md` — workflow and evidence requirements
+- `references/review-rubric.md` — presentation-review rubric
+- `references/lens-briefs.md` — five independent review lenses
+- `references/output-contract.md` — required bilingual report artifacts
