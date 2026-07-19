@@ -1,6 +1,6 @@
 # Review-pack output contract
 
-All reports are Markdown. Use exact slide numbers. Keep recommendations concrete enough that the presenter can revise the deck without guessing. `00_deck_map.md` must include visual-evidence provenance (input format, source PDF or renderer, and any fallback caveat), the slide map, boundary decision, concept-lineage ledger, empirical-evidence-traceability ledger when applicable, and five-entry Parallel review manifest required by `SKILL.md`.
+All reports are Markdown. Use exact slide numbers. Keep recommendations concrete enough that the presenter can revise the deck without guessing. `00_deck_map.md` must include visual-evidence provenance (input format, source PDF or renderer, and any fallback caveat), the slide map, boundary decision, concept-lineage ledger, empirical-evidence-traceability ledger when applicable, and a five-entry Review execution record required by `SKILL.md`. Each record row must identify the lens, owned output, execution mode, verifiable agent/task identifier when available, and status; the five lens reports and their coverage lines, not the record, are the completion evidence.
 
 ## Lens reports
 

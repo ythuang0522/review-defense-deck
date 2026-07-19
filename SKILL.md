@@ -42,15 +42,17 @@ Before dispatch, append the following visible-evidence ledgers to `00_deck_map.m
 
 After fixing the boundary, create `main_slides/` containing only the main-deck images and `main_text.txt` containing only main-deck visible text. These are the review evidence set. Keep full-deck renders and text private to the coordinator.
 
-## 2. Dispatch five independent reviews in parallel
+## 2. Run five isolated lens reviews
 
-Read [references/lens-briefs.md](references/lens-briefs.md), then spawn all five reviewers before waiting for any result. Do not split the deck into slide ranges: every reviewer needs the whole main deck to judge continuity. Give each reviewer only:
+Read [references/lens-briefs.md](references/lens-briefs.md). Do not split the deck into slide ranges: every lens needs the whole main deck to judge continuity. Give each lens only:
 
 - the deck name and input format, but not the source-deck path;
 - `00_deck_map.md`;
 - `main_slides/` and `main_text.txt` only;
 - the rubric and output-contract paths;
 - its assigned lens and output filename.
+
+When the environment supports verifiable parallel dispatch, spawn all five reviewers before waiting for any result. Otherwise, run the five lenses as five sequential isolated passes. For each sequential pass, use only the shared evidence set above, write only its assigned file, and do not read any completed lens report until all five files exist. Use `parallel-agent` only for observed parallel dispatch; use `sequential-isolated` otherwise. Never claim that sequential passes were parallel or separate agents.
 
 Assign exclusive ownership of these files:
 
@@ -60,9 +62,9 @@ Assign exclusive ownership of these files:
 4. `04_language_proofreading.md`
 5. `05_professional_quality.md`
 
-Require exact slide numbers and visible evidence. Reviewers must not inspect supplementary slides, perform web research, audit scientific validity, edit the deck, or read another reviewer's file. Empirical-evidence traceability is in scope only when the deck visibly presents such material; assess what the slides communicate, not the scientific validity of an unstated source.
+Require exact slide numbers and visible evidence. Reviewers or sequential passes must not inspect supplementary slides, perform web research, audit scientific validity, edit the deck, or read another lens report. Empirical-evidence traceability is in scope only when the deck visibly presents such material; assess what the slides communicate, not the scientific validity of an unstated source.
 
-After dispatch, append a `Parallel review manifest` to `00_deck_map.md` listing the five distinct agent/task identifiers, lens, owned output, and status. Record that all five were dispatched before waiting for completion. This manifest is required run evidence, not a substitute for checking the five reports.
+After all five reports exist, append a `Review execution record` to `00_deck_map.md`, with one row per lens: `lens | owned output | execution mode | agent/task identifier when verifiable | status`. Require five distinct lens-specific reports with their required coverage lines; this is the completion evidence. Treat the execution record as transparent provenance, not proof of concurrency or reviewer independence.
 
 ## 3. Synthesize and verify
 

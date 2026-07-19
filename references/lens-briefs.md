@@ -1,6 +1,6 @@
 # Parallel lens briefs
 
-Use one brief per fresh reviewer. Each reviewer must inspect every main-deck slide and relevant adjacent pair, while remaining within its lens. Each reviewer writes only its assigned file.
+Use one brief per fresh reviewer or isolated sequential pass. Each pass must inspect every main-deck slide and relevant adjacent pair while remaining within its lens, and write only its assigned file. Do not read another lens report until all five reports exist.
 
 Every finding must use:
 
