@@ -9,16 +9,27 @@ Produce an evidence-backed review of the main presentation. Treat rendered slide
 
 ## Required supporting skills
 
-- For PPTX input, **REQUIRED SUB-SKILL:** use `pptx` to extract and render the deck.
+- For PPTX input, **REQUIRED SUB-SKILL:** use `pptx` to extract the deck and obtain rendered slide images; XML/text extraction alone is never a substitute for a visual render.
 - For PDF input, **REQUIRED SUB-SKILL:** use `pdf` to extract and render the deck.
 
 ## 1. Prepare one shared evidence set
 
-Create `review_outputs/<deck-stem>/` beside the input deck. If that directory already exists, create `review_outputs/<deck-stem>-<input-extension>/`; never overwrite or reuse another run. Render every slide to a numbered source image and extract its visible text. Never infer visual quality from extracted text alone.
+Create `review_outputs/<deck-stem>/` beside the input deck. If that directory already exists, create `review_outputs/<deck-stem>-<input-extension>/`; never overwrite or reuse another run. Render every slide to a numbered source image and extract its visible text.
+
+For PPTX input, use this visual-evidence precedence:
+
+1. Prefer a PDF supplied by the user and exported from desktop Microsoft PowerPoint; render that PDF to the numbered source images.
+2. If a PowerPoint-native export is available locally, use it and record it as the render source.
+3. If only LibreOffice or another non-native converter is available, stop and request a PowerPoint-exported PDF. Use that converter only when the user explicitly authorizes a marked fallback; record the converter and version, and do not treat a suspected conversion artifact as a deck finding.
+4. If no visual render can be obtained, fail loudly and request a PDF. Never continue with a text-only review.
+
+Rendered images are authoritative for all visible content, including text embedded in figures, SmartArt, embedded charts, and other graphical objects. Use extracted PPTX text only as a supplementary index; verify quoted wording and every visual finding against the rendered image. Inspect figure labels at a resolution sufficient to judge their readability.
 
 Read the complete rendered deck once and write `00_deck_map.md` with one row per slide:
 
 `slide | title | inferred section | purpose/main message | main/supplementary`
+
+At the top of `00_deck_map.md`, record `Visual-evidence provenance:` with the input format, source PDF or renderer, and any fallback caveat.
 
 Identify the first explicit supplementary boundary (`Supplementary`, `Appendix`, `Backup`, `Additional material`, or an equivalent divider). Exclude that divider and all following slides from every review finding. If no divider exists, treat slides through the main conclusion or acknowledgments as main; record any boundary uncertainty in the deck map.
 

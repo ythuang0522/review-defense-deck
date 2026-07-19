@@ -2,7 +2,7 @@
 
 A Codex skill for evidence-backed review of thesis and dissertation oral-defense decks in PDF or PowerPoint format.
 
-The skill renders and maps the main deck, excludes supplementary material, performs five independent presentation-focused reviews, and produces English plus Traditional-Chinese master reports. It enforces an Introduction → Methods → Results → optional Discussion → Conclusion/closing structure while allowing Methods to be a process, argument, analytic framework, or plan. It covers narrative flow, visual clarity, transitions, language, professional readiness, cross-section concept lineage, and empirical-evidence traceability when the deck presents organized empirical material.
+The skill renders and maps the main deck, excludes supplementary material, performs five independent presentation-focused reviews, and produces English plus Traditional-Chinese master reports. It enforces an Introduction → Methods → Results → optional Discussion → Conclusion/closing structure while allowing Methods to be a process, argument, analytic framework, or plan. It covers narrative flow, visual clarity, transitions, language, professional readiness, cross-section concept lineage, and empirical-evidence traceability when the deck presents organized empirical material. For PPTX, a PowerPoint-exported PDF is the preferred visual source; the skill never silently falls back to text-only review or an unmarked non-native conversion.
 
 ## Install
 
