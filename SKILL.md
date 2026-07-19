@@ -24,10 +24,10 @@ Identify the first explicit supplementary boundary (`Supplementary`, `Appendix`,
 
 Map the main deck into Introduction, Methods, Results, optional Discussion, Conclusion, and closing slides. Read [references/review-rubric.md](references/review-rubric.md) before mapping.
 
-Before dispatch, append two visible-evidence ledgers to `00_deck_map.md`:
+Before dispatch, append the following visible-evidence ledgers to `00_deck_map.md`:
 
-- **Terminology lineage:** each model, method, classifier, filter, acronym, and shorthand used from Methods through Conclusion; record first slide, later labels, and whether their relationship is explicitly stated. Treat hierarchical terms such as CNN and ML as unlinked until the deck makes their relationship visible.
-- **Dataset traceability:** each stated train/validation/test count, the named cohort, sample, cell-line, or dataset identities, visible origin/source, definition of one dataset or experimental unit, and whether the stated count reconciles with the named identities and split.
+- **Concept lineage:** each central named concept, procedure, component, acronym, and shorthand that recurs from Methods through Conclusion; record first slide, later labels, and whether their relationship is explicitly stated. Do not assume that terms at different levels of abstraction refer to the same thing; flag only a missing bridge where the deck makes that reference plausible.
+- **Empirical-evidence traceability:** only when the deck visibly presents an evidence collection, material set, participant/sample group, corpus, case set, dataset, or partition, record the origin/context, unit of analysis, identities, counts, and allocation that the deck states or that its visible comparisons require. Otherwise record `Not applicable — no organized empirical material or partition presented`; do not turn the absence of a data split or a particular metadata type into a finding.
 
 After fixing the boundary, create `main_slides/` containing only the main-deck images and `main_text.txt` containing only main-deck visible text. These are the review evidence set. Keep full-deck renders and text private to the coordinator.
 
@@ -49,7 +49,7 @@ Assign exclusive ownership of these files:
 4. `04_language_proofreading.md`
 5. `05_professional_quality.md`
 
-Require exact slide numbers and visible evidence. Reviewers must not inspect supplementary slides, perform web research, audit scientific validity, edit the deck, or read another reviewer's file. Dataset traceability is in scope only as a visible experimental-setting requirement; do not infer, verify, or challenge the scientific validity of an unstated source.
+Require exact slide numbers and visible evidence. Reviewers must not inspect supplementary slides, perform web research, audit scientific validity, edit the deck, or read another reviewer's file. Empirical-evidence traceability is in scope only when the deck visibly presents such material; assess what the slides communicate, not the scientific validity of an unstated source.
 
 After dispatch, append a `Parallel review manifest` to `00_deck_map.md` listing the five distinct agent/task identifiers, lens, owned output, and status. Record that all five were dispatched before waiting for completion. This manifest is required run evidence, not a substitute for checking the five reports.
 

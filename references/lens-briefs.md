@@ -10,7 +10,7 @@ If a required element is absent, cite the section boundary or neighboring slides
 
 ## 1. Structure and narrative
 
-Audit the section sequence and required content. Explicitly test: terminology/background/related work/motivation/objective in the introduction; methods overview before details; datasets and experiment setup before results; visible dataset origin, experimental-unit definition, named identities, and count reconciliation for every train/validation/test split; optional discussion; and a conclusion that answers the objective. Identify logic gaps and missing bridges. Write `01_structure_narrative.md`.
+Audit the section sequence and required content. Explicitly test: terminology/background/related work/motivation/objective in the introduction; methods overview before details; and, when the deck visibly presents empirical material, the origin/context, unit of analysis, identities, counts, and allocation it states—or that its visible comparisons require—for each collection, group, or partition before results. Mark empirical-evidence traceability `Not applicable` when no such material or partition is presented; do not expect a particular split, metadata field, or research design. Also test optional discussion and a conclusion that answers the objective. Identify logic gaps and missing bridges. Write `01_structure_narrative.md`.
 
 ## 2. Slide clarity and visuals
 
@@ -18,11 +18,11 @@ For each slide, state its inferred main message and purpose, then report only ac
 
 ## 3. Transitions and consistency
 
-Audit all consecutive main-slide pairs. Focus on pairs that continue the same concept or method component and on section boundaries. Also audit the deck-wide terminology lineage from the named method/model through the applied result labels and conclusion. Test logical handoff plus terminology, symbol, color, layout, orientation, and detail-level consistency. When a later term such as `ML`, `DL`, `+ML`, or “the model” may name the earlier method but no visible relation is stated, report it. Write `03_transitions_consistency.md`.
+Audit all consecutive main-slide pairs. Focus on pairs that continue the same concept or method component and on section boundaries. Also audit deck-wide concept lineage from a named item through later labels and conclusion. Test logical handoff plus terminology, symbol, color, layout, orientation, and detail-level consistency. When a later broader term or generic shorthand may name an earlier item but no visible relation is stated, report it. Write `03_transitions_consistency.md`.
 
 ## 4. Language and proofreading
 
-Proofread only visible main-deck text. Quote each error, provide a corrected form, and distinguish definite errors from optional style improvements. Check titles, labels, legends, axes, citations, terminology consistency, and cross-section model/filter terminology. When a specific model and a later generic filter term may be the same component, require a visible bridge rather than assuming equivalence. Write `04_language_proofreading.md`.
+Proofread only visible main-deck text. Quote each error, provide a corrected form, and distinguish definite errors from optional style improvements. Check titles, labels, legends, axes, citations, terminology consistency, and cross-section concept lineage. When a specific term and later generic shorthand may name the same item, require a visible bridge rather than assuming equivalence. Write `04_language_proofreading.md`.
 
 ## 5. Professional quality
 

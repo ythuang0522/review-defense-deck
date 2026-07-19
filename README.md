@@ -2,7 +2,7 @@
 
 A Codex skill for evidence-backed review of thesis and dissertation oral-defense decks in PDF or PowerPoint format.
 
-The skill renders and maps the main deck, excludes supplementary material, performs five independent presentation-focused reviews, and produces English plus Traditional-Chinese master reports. It covers narrative flow, visual clarity, transitions, language, professional readiness, method-to-result terminology lineage, and visible dataset traceability.
+The skill renders and maps the main deck, excludes supplementary material, performs five independent presentation-focused reviews, and produces English plus Traditional-Chinese master reports. It covers narrative flow, visual clarity, transitions, language, professional readiness, cross-section concept lineage, and empirical-evidence traceability when the deck presents organized empirical material.
 
 ## Install
 
